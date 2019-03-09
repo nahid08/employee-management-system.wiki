@@ -76,7 +76,7 @@ v. Mitigate Compliance Risk
 
 
 
-3. Plan of Work
+# 3. Plan of Work
 
 An Employee management system is designed to simplify the process of record maintenance of employees in an organisation. It helps in managing the information of employees for HR functions.
 
