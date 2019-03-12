@@ -1,1 +1,3 @@
-employee management system
+Vision statement for Employee Management System software:
+
+-The Employee Management System software {**The**}  is a software application **for** employee and administrator  **who** are finding easy and efficient software service. **Unlike** the currently available system that have poor interface to communicate with and managing the workspace environment , our system allows {**that**} communication with user more efficiently and easily. **Our software** provides administrator user  to easily manage about employee’s workspace or detail and provides employee user to find their workshedule, payment and other information. 
