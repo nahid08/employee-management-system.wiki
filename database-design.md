@@ -1,2 +1,2 @@
-![1NF](Source/2nf.JPG)
-![2NF](Source/3nf.JPG)
+![1NF](database/2nf.JPG)
+![2NF](database/3nf.JPG)
