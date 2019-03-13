@@ -1,1 +1,1 @@
-![2NF](database/2nf.JPG)
+![2nf](database/2nf.jpg)
