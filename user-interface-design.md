@@ -3,6 +3,9 @@
 
 ![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/Registration.JPG)
 
+
+![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/role.JPG)
+
 ![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/update%20(1).JPG)
 
 ![Schedule](Source/schedule.png)
