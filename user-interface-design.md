@@ -9,3 +9,7 @@
 ![Log In](Source/login.JPG)
 
 ![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/leave.JPG)![]
+
+
+
+![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/application.jpg)![]
