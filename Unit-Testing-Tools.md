@@ -81,9 +81,7 @@ Advantage:
 
 Disadvantages:
 
-        -out-of-container integration testing for Java EE and Spring-based apps.
-        -mocking API with recording & verification syntax.
-        -faking API for replacing implementations
+        -Unnecessary Unit Tests can lead to considerably high maintenance cost to your overall project.
 
 
 
