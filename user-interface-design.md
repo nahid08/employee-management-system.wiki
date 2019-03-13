@@ -1,5 +1,5 @@
 
-![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/Dashboard.JPG)![]
+![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/Dashboard.JPG)
 
 ![Schedule](Source/schedule.png)
 
@@ -7,8 +7,8 @@
 
 ![Log In](Source/login.JPG)
 
-![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/leave.JPG)![]
+![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/leave.JPG)
 
 
 
-![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/application.jpg)![]
+![](https://github.com/nahid08/employee-management-system/blob/master/Resource/image/application.jpg)
