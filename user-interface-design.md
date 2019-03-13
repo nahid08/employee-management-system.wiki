@@ -1,1 +1,1 @@
-![attendance]("Resource/image/attendance.png)
+![attendance]("Resource/image/attendance.jpg)
