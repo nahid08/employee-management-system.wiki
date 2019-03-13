@@ -69,3 +69,24 @@ Advantage:
 
 	-if you change the method or function name and don't update the @covers annotation, then your code coverage won't cover the function or method you actually tested.
  
+
+**# JMockit:**
+
+Advantage:
+
+
+	-out-of-container integration testing for Java EE and Spring-based apps.
+        -mocking API with recording & verification syntax.
+        -faking API for replacing implementations
+
+Disadvantages:
+
+        -out-of-container integration testing for Java EE and Spring-based apps.
+        -mocking API with recording & verification syntax.
+        -faking API for replacing implementations
+
+
+
+
+
+
