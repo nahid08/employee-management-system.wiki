@@ -1,2 +1,1 @@
-
-![img1](Resources/payroll.JPG)
+ok
